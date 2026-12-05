@@ -1,4 +1,4 @@
 K9UPD 1
-version 1
+version 2
 apk 20
-file index.html 9a1eed81adb2bed48c53c8aca1e4aec3bd48933c23a045d49211f16e3ac54f4c 42628
+file index.html fd43c792f1cc0ce22c8f551906ee48cc79b3b6624afd07e3712a877de3927192 42866
