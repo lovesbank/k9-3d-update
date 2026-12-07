@@ -1,4 +1,4 @@
 K9UPD 1
-version 2
-apk 20
-file index.html fd43c792f1cc0ce22c8f551906ee48cc79b3b6624afd07e3712a877de3927192 42866
+version 3
+apk 42
+file assets/index-B5TCXvhX.js 4858577c73662d9c02670c094f75d596eb0724a0b117f600fc3bb95f5d254c6b 1212120
