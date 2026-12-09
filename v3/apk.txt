@@ -1,0 +1,6 @@
+K9APK 1
+code 1
+name 1.00-v3m001
+url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model001.apk
+sha256 ac10194dd4def8cea711f283cd2312cb4afa653808177c1cce54678145900460
+size 56497269
