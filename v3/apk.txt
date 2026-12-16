@@ -1,6 +1,6 @@
 K9APK 1
-code 81
-name 1.80-v3m081
-url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model081.apk
-sha256 3668e9d680c9443dc39409af4f057dc67d66864ad06fb1f001c28d2506dc2a58
+code 82
+name 1.81-v3m082
+url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model082.apk
+sha256 f13bc413604ddbcd57d7c409abe0f2d9401d888cfcb1a930bbba8aa8ff36daa7
 size 56575239
