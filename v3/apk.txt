@@ -1,6 +1,6 @@
 K9APK 1
-code 100
-name 1.99-v3m100
-url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model100.apk
-sha256 1b4a9aa1b8864ba221a00ddfa77c23c25e4844e511e8d95bacb5532443459182
+code 101
+name 2.00-v3m101
+url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model101.apk
+sha256 ea09e1910b265c78b5043e2c84939b6e2766959c330d7064d6bcd45ece7116f4
 size 56583431
