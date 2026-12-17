@@ -1,6 +1,6 @@
 K9APK 1
-code 151
-name 2.34-v3m151
-url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model151.apk
-sha256 0986e016806cbed1b4fe4ab41c30ba2e77e2b0bc0fddf0ca9331c0bb99927290
+code 152
+name 2.34-v3m152
+url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model152.apk
+sha256 679e375c59af0a681fe8179d00e39579e39d3ddc6d951ae218c44435f733c924
 size 56595719
