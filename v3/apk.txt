@@ -1,6 +1,6 @@
 K9APK 1
-code 133
-name 2.32-v3m133
-url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model133.apk
-sha256 cfb3646aeb27c674bb3f496efad2feb6fd87b99868cc3e71fe28e7991235e1df
+code 134
+name 2.33-v3m134
+url https://raw.githubusercontent.com/lovesbank/k9-3d-update/main/apk/k9-3d-V3-model134.apk
+sha256 86687d6232b1542c5a4258f0c7d4e71ff4a59ece1c43e960edfdd97e7163d55a
 size 56591623
