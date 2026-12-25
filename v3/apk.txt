@@ -1,6 +1,6 @@
 K9APK 1
-code 190
-name 2.38-v3m190
-url https://github.com/lovesbank/k9-3d-update/releases/download/v3-apk/k9-3d-V3-model190.apk
-sha256 098a1938e86b6af05190b67ff40a7c8c0c868bd407ee597cd93cf7da1da6b0cb
-size 57087455
+code 191
+name 2.38-v3m191
+url https://github.com/lovesbank/k9-3d-update/releases/download/v3-apk/k9-3d-V3-model191.apk
+sha256 3a5e36ce70e444a2315b098ae3572106e9d8c7d1ca0c9d5219a4f16bf7fc02d8
+size 57091551
