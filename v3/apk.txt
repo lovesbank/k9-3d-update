@@ -1,6 +1,6 @@
 K9APK 1
-code 224
-name 2.59-v3m224
-url https://github.com/lovesbank/k9-3d-update/releases/download/v3-apk/k9-3d-V3-model224.apk
-sha256 c575010977ee1c34bf83d1048e901e88ae3c673ef36d2c3f073f8d3b89f04ed2
+code 225
+name 2.60-v3m225
+url https://github.com/lovesbank/k9-3d-update/releases/download/v3-apk/k9-3d-V3-model225.apk
+sha256 c78d1a293acc2ce7b7d4e893be30540a9d1cb1d17ce691efcc4be73f7f7a4f64
 size 57509761
