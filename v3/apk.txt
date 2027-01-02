@@ -1,6 +1,6 @@
 K9APK 1
-code 227
-name 2.61-v3m227
-url https://github.com/lovesbank/k9-3d-update/releases/download/v3-apk/k9-3d-V3-model227.apk
-sha256 0c15dbc8499fbbb2e6df1750a9ba9c18ce6e844dd6c23caa92398fe0a3cfaff2
-size 57513737
+code 228
+name 2.62-v3m228
+url https://github.com/lovesbank/k9-3d-update/releases/download/v3-apk/k9-3d-V3-model228.apk
+sha256 61d3efdb4d84787d849f8879c2821abe054800c7775819eeedaecaeefda651c9
+size 57513857
